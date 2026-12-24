@@ -10,10 +10,6 @@
 
 **Ericsson kget dump in, clean Excel workbook out: one sheet per MO class, and nothing dropped silently.** Every line the parser can't place lands on a Checks sheet with its line number. Checked against an independent parser, the Excel file standard and a live-node kget; a 75 MB file with 65,600 MOs ran end to end.
 
-Turn an Ericsson kget dump into an Excel workbook, in your browser.
-
-**Use it here: https://fkamanzi.github.io/kget2xlsx/**
-
 Open the link in Chrome or Edge, drop your kget file, and click **Download Excel**. Nothing to install.
 
 On a phone, open the link in Chrome or Safari. Browsers inside apps such as LinkedIn often can't pick or save files.
