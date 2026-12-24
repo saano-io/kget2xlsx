@@ -1,10 +1,10 @@
 # kget → Excel · by SAANO
 
-<a href="https://fkamanzi.github.io/kget2xlsx/"><img src="demo.svg" alt="kget to Excel walk-through: a kget dump is parsed in the browser into a workbook with one sheet per MO class, a Summary, Parameters and Checks" width="100%"></a>
+<a href="https://saano-io.github.io/kget2xlsx/"><img src="demo.svg" alt="kget to Excel walk-through: a kget dump is parsed in the browser into a workbook with one sheet per MO class, a Summary, Parameters and Checks" width="100%"></a>
 
 <p align="center">
-  <a href="https://fkamanzi.github.io/kget2xlsx/"><img src="https://img.shields.io/badge/Open%20kget%20%E2%86%92%20Excel-free%2C%20in%20your%20browser-107C41?style=for-the-badge&labelColor=11161C" alt="Open kget to Excel"></a>
-  <a href="https://github.com/fkamanzi/SectorMap"><img src="https://img.shields.io/badge/Also%20free-SectorMap-1F7A4D?style=for-the-badge&labelColor=11161C" alt="SectorMap"></a>
+  <a href="https://saano-io.github.io/kget2xlsx/"><img src="https://img.shields.io/badge/Open%20kget%20%E2%86%92%20Excel-free%2C%20in%20your%20browser-107C41?style=for-the-badge&labelColor=11161C" alt="Open kget to Excel"></a>
+  <a href="https://github.com/saano-io/SectorMap"><img src="https://img.shields.io/badge/Also%20free-SectorMap-1F7A4D?style=for-the-badge&labelColor=11161C" alt="SectorMap"></a>
   <a href="https://saano-io.pages.dev/"><img src="https://img.shields.io/badge/SAANO-more%20tools-F5A623?style=for-the-badge&labelColor=11161C" alt="SAANO"></a>
 </p>
 
@@ -14,7 +14,7 @@ Open the link in Chrome or Edge, drop your kget file, and click **Download Excel
 
 On a phone, open the link in Chrome or Safari. Browsers inside apps such as LinkedIn often can't pick or save files.
 
-If the link doesn't load on your network, download the ZIP from https://github.com/fkamanzi/kget2xlsx/archive/refs/heads/main.zip, unzip it, and open `index.html` in Chrome or Edge. It works the same offline.
+If the link doesn't load on your network, download the ZIP from https://github.com/saano-io/kget2xlsx/archive/refs/heads/main.zip, unzip it, and open `index.html` in Chrome or Edge. It works the same offline.
 
 ## What the workbook holds
 
