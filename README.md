@@ -51,7 +51,7 @@ Independent tool; not affiliated with or endorsed by Ericsson.
 
 ## Built by SAANO
 
-kget to Excel is made and maintained by **[SAANO AI Networks](https://saano-io.pages.dev/)** (SAANO AI NETWORKS LTD, Kigali), founded by Frutos Kamanzi after 18+ years in live operator networks. SAANO also runs [36 browser tools](https://saano-io.pages.dev/tools/) for telecom, banking, energy and public services, and delivers written root cause in 3 days at a [fixed price](https://saano-io.pages.dev/#prices).
+kget to Excel is made and maintained by **[SAANO AI Networks](https://saano-io.pages.dev/)** (SAANO AI NETWORKS LTD, Kigali), founded by Frutos Kamanzi after 18+ years in live operator networks. SAANO also runs [235 telecom tools](https://saano-io.pages.dev/tools/), all open to try, with further checks for banks, energy and public services, and delivers written root cause in 3 days at a [fixed price](https://saano-io.pages.dev/#prices).
 
 | Need | Ask SAANO |
 |---|---|
