@@ -1,6 +1,6 @@
 # kget → Excel · by SAANO
 
-<a href="https://saano-io.github.io/kget2xlsx/"><img src="demo-festive.svg" alt="kget to Excel walk-through: a kget dump is parsed in the browser into a workbook with one sheet per MO class, a Summary, Parameters and Checks" width="100%"></a>
+<a href="https://saano-io.pages.dev/tools/config-workbook/?via=gh-kget"><img src="demo-festive.svg" alt="kget to Excel walk-through: a kget dump is parsed in the browser into a workbook with one sheet per MO class, a Summary, Parameters and Checks" width="100%"></a>
 
 <p align="center">
   <a href="https://saano-io.github.io/kget2xlsx/"><img src="https://img.shields.io/badge/Open%20kget%20%E2%86%92%20Excel-free%2C%20in%20your%20browser-107C41?style=for-the-badge&labelColor=11161C" alt="Open kget to Excel"></a>
